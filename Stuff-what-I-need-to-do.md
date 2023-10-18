@@ -23,7 +23,8 @@ Outline the structure of the rest of the report
 list major technical requirements in priority order and mark
 critical goals as such. 
 
-The technical goals should document the ## redundancy,
+The technical goals should document the 
+redundancy,
 ## scalability, availability, network performance, security, manageability, usability,
 ## adaptability and affordability.
 
