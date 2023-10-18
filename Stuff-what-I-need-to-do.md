@@ -1,35 +1,33 @@
 # 1. Synopsis/Executive Summary
-The report can be many pages in length. For this reason, you must include an
-Executive Summary that succinctly states the major points of the document at the
-beginning of the document. The Executive Summary should be no more than one
-page and should be targeted at the managers and key project participants of
-GeoTech who will decide whether to accept your design. Although the Executive
-Summary can include some technical information, it should not provide technical
-details
+succinctly states the major points of the document.
+no more than one page and should be targeted at the managers
+it should not provide technical details
+
+## We're gonna be doing this last
 
 # 2. Introduction
-This section explains why the reader should care by highlighting the importance of
-redesigning the network infrastructure with background and general information.
-Present an overview of the current state of the network design.
-Oppose the current design of GeoTech, reveal the problems in the existing network
-infrastructure and formulate your hypothesis.
+highlighting the importance of redesigning the network 
+overview of the current state of the network design.
+reveal the problems in the existing network
 State the aim of the report, outline the characteristics of the study and describe the
 notable results.
 Outline the structure of the rest of the report
 
 # 3. Design Requirements
-This section is your opportunity to list the major technical requirements for the
-network design. The goals should be listed in priority order in this section and mark
-critical goals as such. The technical goals should document the redundancy,
-scalability, availability, network performance, security, manageability, usability,
-adaptability and affordability.
+list major technical requirements in priority order and mark
+critical goals as such. 
+The technical goals should document the ## redundancy,
+## scalability, availability, network performance, security, manageability, usability,
+## adaptability and affordability.
 
 # 4. Current State of the Network
-This section should analyse the current network's structure and performance and
-identify the important issues of the existing network. You should indicate whether
-networks are hierarchical or flat, structured or unstructured, layered or not, and so
-on. You should also indicate network geometry (star, ring, bus, hub and spoke, or
-mesh). The documentation of the current state of the network also can briefly
+analyse the current network structure and performance and identify the important issues.
+You should indicate whether
+networks are hierarchical or flat, structured or unstructured, layered or not, 
+
+You should also indicate network geometry (star, ring, bus, hub and spoke, or
+mesh). 
+The documentation of the current state of the network also can briefly
 describe any strategies or standards used for network addressing and device
 naming and issues
 
