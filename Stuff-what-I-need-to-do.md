@@ -1,7 +1,10 @@
 # 1. Synopsis/Executive Summary
 succinctly states the major points of the document.
+
 no more than one page and should be targeted at the managers
+
 it should not provide technical details
+
 
 ## We're gonna be doing this last
 
