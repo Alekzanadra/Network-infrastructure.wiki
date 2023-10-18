@@ -5,31 +5,37 @@ no more than one page and should be targeted at the managers
 
 it should not provide technical details
 
-
 ## We're gonna be doing this last
 
 # 2. Introduction
 highlighting the importance of redesigning the network 
+
 overview of the current state of the network design.
+
 reveal the problems in the existing network
+
 State the aim of the report, outline the characteristics of the study and describe the
 notable results.
+
 Outline the structure of the rest of the report
 
 # 3. Design Requirements
 list major technical requirements in priority order and mark
 critical goals as such. 
+
 The technical goals should document the ## redundancy,
 ## scalability, availability, network performance, security, manageability, usability,
 ## adaptability and affordability.
 
 # 4. Current State of the Network
 analyse the current network structure and performance and identify the important issues.
+
 You should indicate whether
 networks are hierarchical or flat, structured or unstructured, layered or not, 
 
 You should also indicate network geometry (star, ring, bus, hub and spoke, or
 mesh). 
+
 The documentation of the current state of the network also can briefly
 describe any strategies or standards used for network addressing and device
 naming and issues
